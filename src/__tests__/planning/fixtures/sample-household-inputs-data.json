@@ -1,0 +1,618 @@
+{
+  "dual-earner": {
+    "householdId": "demo-household",
+    "input": {
+      "assumptions": {
+        "inflationRate": 0.03,
+        "ssBenefitReduction": 0,
+        "returnUsLargeCap": 0.08,
+        "returnUsSmallCap": 0.09,
+        "returnIntlDeveloped": 0.065,
+        "returnEmergingMarkets": 0.07,
+        "returnUsAggregateBonds": 0.04,
+        "returnRealEstate": 0.058,
+        "returnCash": 0.04,
+        "returnListedReits": 0.062,
+        "retirementSpendingPct": 0.8,
+        "spendingGrowthRate": 0.005,
+        "savingsToInvestmentsPct": 0.6
+      },
+      "members": [
+        {
+          "memberId": "member-alex",
+          "name": "Alex",
+          "currentAge": 32,
+          "retirementAge": 63,
+          "lifeExpectancy": 90,
+          "currentAnnualSalary": 148800,
+          "salaryGrowthRate": 0.035,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 2800,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": [
+            {
+              "label": "Example Corp Salary",
+              "type": "W2_SALARY",
+              "annualAmount": 148800,
+              "growthRate": 0.035,
+              "annualBonus": 0,
+              "startYear": null,
+              "endYear": null,
+              "amountByYear": {},
+              "stopsAtRetirement": true
+            }
+          ]
+        },
+        {
+          "memberId": "member-sam",
+          "name": "Sam",
+          "currentAge": 34,
+          "retirementAge": 63,
+          "lifeExpectancy": 92,
+          "currentAnnualSalary": 129600,
+          "salaryGrowthRate": 0.03,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 2400,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": [
+            {
+              "label": "Example Two Corp Salary",
+              "type": "W2_SALARY",
+              "annualAmount": 129600,
+              "growthRate": 0.03,
+              "annualBonus": 0,
+              "startYear": null,
+              "endYear": null,
+              "amountByYear": {},
+              "stopsAtRetirement": true
+            },
+            {
+              "label": "Freelance Design",
+              "type": "SELF_EMPLOYMENT",
+              "annualAmount": 12000,
+              "growthRate": 0.02,
+              "annualBonus": 0,
+              "startYear": null,
+              "endYear": null,
+              "amountByYear": {},
+              "stopsAtRetirement": false
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "name": "Working",
+          "sortOrder": 0,
+          "startAge": 32,
+          "endAge": 62,
+          "startYear": null,
+          "endYear": null,
+          "incomeMultiplier": 1,
+          "spendingMultiplier": 1,
+          "annualIncome": null,
+          "annualExpenses": null
+        },
+        {
+          "name": "Early Retirement",
+          "sortOrder": 1,
+          "startAge": 63,
+          "endAge": 69,
+          "startYear": null,
+          "endYear": null,
+          "incomeMultiplier": 0,
+          "spendingMultiplier": 0.85,
+          "annualIncome": null,
+          "annualExpenses": null
+        },
+        {
+          "name": "Full Retirement",
+          "sortOrder": 2,
+          "startAge": 70,
+          "endAge": 90,
+          "startYear": null,
+          "endYear": null,
+          "incomeMultiplier": 0,
+          "spendingMultiplier": 0.75,
+          "annualIncome": null,
+          "annualExpenses": null
+        }
+      ],
+      "milestones": [
+        {
+          "name": "Alex Raise",
+          "type": "SALARY_CHANGE",
+          "triggerYear": 2026,
+          "triggerAge": null,
+          "oneTimeCost": null,
+          "oneTimeWindfall": null,
+          "monthlyIncomeChange": 650,
+          "monthlyExpenseChange": null,
+          "assetChange": null,
+          "liabilityChange": null,
+          "durationMonths": null
+        },
+        {
+          "name": "Baby",
+          "type": "CHILD_BIRTH",
+          "triggerYear": 2027,
+          "triggerAge": null,
+          "oneTimeCost": 8000,
+          "oneTimeWindfall": null,
+          "monthlyIncomeChange": null,
+          "monthlyExpenseChange": 1200,
+          "assetChange": null,
+          "liabilityChange": null,
+          "durationMonths": null
+        },
+        {
+          "name": "Home Purchase",
+          "type": "HOME_PURCHASE",
+          "triggerYear": 2028,
+          "triggerAge": null,
+          "oneTimeCost": 35000,
+          "oneTimeWindfall": null,
+          "monthlyIncomeChange": null,
+          "monthlyExpenseChange": 800,
+          "assetChange": null,
+          "liabilityChange": null,
+          "durationMonths": null
+        },
+        {
+          "name": "Child College",
+          "type": "CHILD_COLLEGE",
+          "triggerYear": 2045,
+          "triggerAge": null,
+          "oneTimeCost": 0,
+          "oneTimeWindfall": null,
+          "monthlyIncomeChange": null,
+          "monthlyExpenseChange": 3500,
+          "assetChange": null,
+          "liabilityChange": null,
+          "durationMonths": 48
+        },
+        {
+          "name": "Retirement",
+          "type": "RETIREMENT",
+          "triggerYear": null,
+          "triggerAge": 63,
+          "oneTimeCost": null,
+          "oneTimeWindfall": null,
+          "monthlyIncomeChange": null,
+          "monthlyExpenseChange": null,
+          "assetChange": null,
+          "liabilityChange": null,
+          "durationMonths": null
+        },
+        {
+          "name": "Social Security",
+          "type": "SOCIAL_SECURITY",
+          "triggerYear": null,
+          "triggerAge": 67,
+          "oneTimeCost": null,
+          "oneTimeWindfall": null,
+          "monthlyIncomeChange": 5200,
+          "monthlyExpenseChange": null,
+          "assetChange": null,
+          "liabilityChange": null,
+          "durationMonths": null
+        }
+      ],
+      "snapshot": {
+        "totalAssets": 883766.58,
+        "totalLiabilities": 393556.49,
+        "investmentAssets": 232345.46,
+        "cashAssets": 0,
+        "currentAnnualSpending": 78864,
+        "currentAnnualIncome": 303072,
+        "assetAllocation": {
+          "equities": 0.8115781826544158,
+          "fixedIncome": 0.12569642614485663,
+          "realEstate": 0,
+          "cash": 0.06272539120072752,
+          "other": 0
+        },
+        "assetAllocationBasis": "HOLDINGS",
+        "taxableAssets": 64548.64,
+        "taxDeferredAssets": 116327.1,
+        "taxExemptAssets": 51469.72,
+        "taxableBasisRatio": 0.8614632995542284,
+        "taxableBasisSource": "HOLDINGS",
+        "assumedTaxPoolAccountCount": 0,
+        "debts": [
+          {
+            "label": "Joint Mortgage",
+            "balance": 352600,
+            "annualRateRatio": 0.065,
+            "monthlyPayment": 2629.402977730736
+          },
+          {
+            "label": "Alex Auto Loan",
+            "balance": 13670,
+            "annualRateRatio": 0.049,
+            "monthlyPayment": 485
+          },
+          {
+            "label": "Sam Student Loan",
+            "balance": 22740,
+            "annualRateRatio": 0.055,
+            "monthlyPayment": 320
+          }
+        ]
+      },
+      "projectionYears": 59,
+      "glidepath": {
+        "enabled": false,
+        "targetEquity": 0.5
+      }
+    }
+  },
+  "tight-budget": {
+    "householdId": "persona-tight",
+    "input": {
+      "assumptions": {
+        "inflationRate": 0.025,
+        "ssBenefitReduction": 0,
+        "returnUsLargeCap": 0.052,
+        "returnUsSmallCap": 0.045,
+        "returnIntlDeveloped": 0.071,
+        "returnEmergingMarkets": 0.059,
+        "returnUsAggregateBonds": 0.041,
+        "returnRealEstate": 0.058,
+        "returnCash": 0.038,
+        "returnListedReits": 0.062,
+        "retirementSpendingPct": 0.8,
+        "spendingGrowthRate": 0.005,
+        "savingsToInvestmentsPct": 0.6
+      },
+      "members": [
+        {
+          "memberId": "member-01",
+          "name": "Jordan",
+          "currentAge": 47,
+          "retirementAge": 65,
+          "lifeExpectancy": 88,
+          "currentAnnualSalary": 78000,
+          "salaryGrowthRate": 0.025,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 2450,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": [
+            {
+              "label": "Jordan salary",
+              "type": "W2_SALARY",
+              "annualAmount": 78000,
+              "growthRate": 0.025,
+              "annualBonus": 0,
+              "startYear": null,
+              "endYear": null,
+              "amountByYear": {},
+              "stopsAtRetirement": true
+            }
+          ]
+        },
+        {
+          "memberId": "member-02",
+          "name": "Robin",
+          "currentAge": 44,
+          "retirementAge": 65,
+          "lifeExpectancy": 91,
+          "currentAnnualSalary": 57000,
+          "salaryGrowthRate": 0.02,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 1890,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": [
+            {
+              "label": "Robin salary",
+              "type": "W2_SALARY",
+              "annualAmount": 57000,
+              "growthRate": 0.02,
+              "annualBonus": 0,
+              "startYear": null,
+              "endYear": null,
+              "amountByYear": {},
+              "stopsAtRetirement": true
+            }
+          ]
+        }
+      ],
+      "phases": [],
+      "milestones": [],
+      "snapshot": {
+        "totalAssets": 707900,
+        "totalLiabilities": 226550,
+        "investmentAssets": 302300,
+        "cashAssets": 0,
+        "currentAnnualSpending": 69360,
+        "currentAnnualIncome": 102600,
+        "assetAllocation": {
+          "equities": 0.701290109163083,
+          "fixedIncome": 0.26794574925570624,
+          "realEstate": 0,
+          "cash": 0.030764141581210717,
+          "other": 0
+        },
+        "assetAllocationBasis": "HOLDINGS",
+        "taxableAssets": 21800,
+        "taxDeferredAssets": 280500,
+        "taxExemptAssets": 0,
+        "taxableBasisRatio": 1,
+        "taxableBasisSource": "PARTIAL",
+        "assumedTaxPoolAccountCount": 1,
+        "debts": [
+          {
+            "label": "Home Mortgage",
+            "balance": 212400,
+            "annualRateRatio": 0.0425,
+            "monthlyPayment": 1465.980875416839
+          },
+          {
+            "label": "Jordan Auto Loan",
+            "balance": 9850,
+            "annualRateRatio": 0.069,
+            "monthlyPayment": 474
+          }
+        ]
+      },
+      "projectionYears": 48,
+      "taxConfig": {
+        "filingStatus": "MARRIED_FILING_JOINTLY",
+        "stateCode": "NC"
+      },
+      "glidepath": {
+        "enabled": false,
+        "targetEquity": 0.5
+      }
+    }
+  },
+  "retired": {
+    "householdId": "persona-retired",
+    "input": {
+      "assumptions": {
+        "inflationRate": 0.025,
+        "ssBenefitReduction": 0,
+        "returnUsLargeCap": 0.052,
+        "returnUsSmallCap": 0.045,
+        "returnIntlDeveloped": 0.071,
+        "returnEmergingMarkets": 0.059,
+        "returnUsAggregateBonds": 0.041,
+        "returnRealEstate": 0.058,
+        "returnCash": 0.038,
+        "returnListedReits": 0.062,
+        "retirementSpendingPct": 0.8,
+        "spendingGrowthRate": 0.005,
+        "savingsToInvestmentsPct": 0.6
+      },
+      "members": [
+        {
+          "memberId": "member-03",
+          "name": "Taylor",
+          "currentAge": 77,
+          "retirementAge": 63,
+          "lifeExpectancy": 92,
+          "currentAnnualSalary": 0,
+          "salaryGrowthRate": 0.03,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 2980,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": []
+        },
+        {
+          "memberId": "member-04",
+          "name": "Morgan",
+          "currentAge": 75,
+          "retirementAge": 66,
+          "lifeExpectancy": 89,
+          "currentAnnualSalary": 0,
+          "salaryGrowthRate": 0.03,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 2240,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": []
+        }
+      ],
+      "phases": [],
+      "milestones": [],
+      "snapshot": {
+        "totalAssets": 514800,
+        "totalLiabilities": 0,
+        "investmentAssets": 151000,
+        "cashAssets": 0,
+        "currentAnnualSpending": 107520,
+        "currentAnnualIncome": 62640,
+        "assetAllocation": {
+          "equities": 0.2980132450331126,
+          "fixedIncome": 0.5993377483443708,
+          "realEstate": 0,
+          "cash": 0.10264900662251655,
+          "other": 0
+        },
+        "assetAllocationBasis": "HOLDINGS",
+        "taxableAssets": 31000,
+        "taxDeferredAssets": 96000,
+        "taxExemptAssets": 24000,
+        "taxableBasisRatio": 1,
+        "taxableBasisSource": "PARTIAL",
+        "assumedTaxPoolAccountCount": 0,
+        "debts": []
+      },
+      "projectionYears": 16,
+      "taxConfig": {
+        "filingStatus": "MARRIED_FILING_JOINTLY",
+        "stateCode": "FL"
+      },
+      "glidepath": {
+        "enabled": false,
+        "targetEquity": 0.5
+      }
+    }
+  },
+  "underwater": {
+    "householdId": "persona-underwater",
+    "input": {
+      "assumptions": {
+        "inflationRate": 0.025,
+        "ssBenefitReduction": 0,
+        "returnUsLargeCap": 0.052,
+        "returnUsSmallCap": 0.045,
+        "returnIntlDeveloped": 0.071,
+        "returnEmergingMarkets": 0.059,
+        "returnUsAggregateBonds": 0.041,
+        "returnRealEstate": 0.058,
+        "returnCash": 0.038,
+        "returnListedReits": 0.062,
+        "retirementSpendingPct": 0.8,
+        "spendingGrowthRate": 0.005,
+        "savingsToInvestmentsPct": 0.6
+      },
+      "members": [
+        {
+          "memberId": "member-05",
+          "name": "Casey",
+          "currentAge": 27,
+          "retirementAge": 67,
+          "lifeExpectancy": 90,
+          "currentAnnualSalary": 47500,
+          "salaryGrowthRate": 0.035,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 1620,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": [
+            {
+              "label": "Casey salary",
+              "type": "W2_SALARY",
+              "annualAmount": 47500,
+              "growthRate": 0.035,
+              "annualBonus": 0,
+              "startYear": null,
+              "endYear": null,
+              "amountByYear": {},
+              "stopsAtRetirement": true
+            }
+          ]
+        }
+      ],
+      "phases": [],
+      "milestones": [],
+      "snapshot": {
+        "totalAssets": 15840,
+        "totalLiabilities": 63150,
+        "investmentAssets": 0,
+        "cashAssets": 0,
+        "currentAnnualSpending": 35952,
+        "currentAnnualIncome": 36120,
+        "assetAllocation": {
+          "equities": 0.6,
+          "fixedIncome": 0.4,
+          "realEstate": 0,
+          "cash": 0,
+          "other": 0
+        },
+        "assetAllocationBasis": "ASSUMED",
+        "taxableAssets": 0,
+        "taxDeferredAssets": 0,
+        "taxExemptAssets": 0,
+        "taxableBasisRatio": 1,
+        "taxableBasisSource": "ASSUMED",
+        "assumedTaxPoolAccountCount": 0,
+        "debts": [
+          {
+            "label": "Household Student Loan",
+            "balance": 41600,
+            "annualRateRatio": 0.068,
+            "monthlyPayment": 598.4177169469822
+          },
+          {
+            "label": "Household Auto Loan",
+            "balance": 12100,
+            "annualRateRatio": 0.114,
+            "monthlyPayment": 356
+          }
+        ]
+      },
+      "projectionYears": 64,
+      "taxConfig": {
+        "filingStatus": "SINGLE",
+        "stateCode": "TX"
+      },
+      "glidepath": {
+        "enabled": false,
+        "targetEquity": 0.5
+      }
+    }
+  },
+  "thin": {
+    "householdId": "persona-thin",
+    "input": {
+      "assumptions": {
+        "inflationRate": 0.025,
+        "ssBenefitReduction": 0,
+        "returnUsLargeCap": 0.052,
+        "returnUsSmallCap": 0.045,
+        "returnIntlDeveloped": 0.071,
+        "returnEmergingMarkets": 0.059,
+        "returnUsAggregateBonds": 0.041,
+        "returnRealEstate": 0.058,
+        "returnCash": 0.038,
+        "returnListedReits": 0.062,
+        "retirementSpendingPct": 0.8,
+        "spendingGrowthRate": 0.005,
+        "savingsToInvestmentsPct": 0.6
+      },
+      "members": [
+        {
+          "memberId": "member-06",
+          "name": "Riley",
+          "currentAge": null,
+          "retirementAge": 65,
+          "lifeExpectancy": 90,
+          "currentAnnualSalary": 0,
+          "salaryGrowthRate": 0.03,
+          "annualBonusEstimate": 0,
+          "ssBenefitMonthly": 0,
+          "ssClaimingAge": 67,
+          "salaryByYear": {},
+          "incomeSources": []
+        }
+      ],
+      "phases": [],
+      "milestones": [],
+      "snapshot": {
+        "totalAssets": 464300,
+        "totalLiabilities": 274000,
+        "investmentAssets": 46000,
+        "cashAssets": 0,
+        "currentAnnualSpending": 0,
+        "currentAnnualIncome": 0,
+        "assetAllocation": {
+          "equities": 0.6,
+          "fixedIncome": 0.4,
+          "realEstate": 0,
+          "cash": 0,
+          "other": 0
+        },
+        "assetAllocationBasis": "ASSUMED",
+        "taxableAssets": 46000,
+        "taxDeferredAssets": 0,
+        "taxExemptAssets": 0,
+        "taxableBasisRatio": 1,
+        "taxableBasisSource": "ASSUMED",
+        "assumedTaxPoolAccountCount": 0,
+        "debts": []
+      },
+      "projectionYears": 35,
+      "glidepath": {
+        "enabled": false,
+        "targetEquity": 0.5
+      }
+    }
+  }
+}

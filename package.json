@@ -1,0 +1,32 @@
+{
+  "name": "household-projection",
+  "version": "1.0.0",
+  "description": "Pure TypeScript engines for household financial projection: a deterministic year-by-year ledger, Monte Carlo paths, and depletion statistics.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": ["dist", "src", "!src/__tests__", "README.md", "LICENSE"],
+  "engines": { "node": ">=20.10" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:tz": "TZ=America/New_York vitest run --config vitest.tz.config.ts && TZ=Asia/Tokyo vitest run --config vitest.tz.config.ts",
+    "example": "tsx examples/basic.ts"
+  },
+  "keywords": ["finance", "retirement", "projection", "monte-carlo", "simulation", "household"],
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
